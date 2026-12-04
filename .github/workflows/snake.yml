@@ -19,10 +19,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Générer les animations SVG
-        uses: Platane/snk@v3.5.0
+        uses: uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
           github_user_name: PlouhinecRaphael
-          outputs: |
+          outputs: uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
             dist/github-snake.svg?color_snake=#007BFF&color_dots=#E8F1FA,#B9D7F2,#74B4EE,#328CE0,#007BFF
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#00BFFF&color_dots=#101010,#19324A,#00558F,#007BFF,#00BFFF
 
