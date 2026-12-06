@@ -1,4 +1,3 @@
-
 name: Generate contribution snake
 
 on:
@@ -26,15 +25,19 @@ jobs:
             dist/github-snake.svg?color_snake=%23007BFF&color_dots=%230B1F33,%23004C99,%23007BFF,%2300BFFF,%2399E6FF
             dist/github-snake-dark.svg?palette=github-dark&color_snake=%2300BFFF&color_dots=%230B1F33,%23004C99,%23007BFF,%2300BFFF,%2399E6FF
 
+      # Le dossier dist/ est créé par un conteneur Docker (propriétaire root) :
+      # on copie les SVG dans un dossier temporaire avant d'y créer le dépôt Git.
       - name: Publish SVGs to output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd dist
-          git init
+          ls -la dist
+          mkdir -p "$RUNNER_TEMP/snake"
+          cp dist/*.svg "$RUNNER_TEMP/snake/"
+          cd "$RUNNER_TEMP/snake"
+          git init -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b output
           git add .
           git commit -m "Update contribution snake"
           git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
