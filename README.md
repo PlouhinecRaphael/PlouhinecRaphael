@@ -18,7 +18,10 @@ J’aime voir une idée prendre forme au fil du code. J’apprends en testant, e
 
 ## 🧭 À propos
 
-Avant le code, il y a eu l’électronique numérique, les automatismes et les machines de production. J’y ai appris à **respecter des procédures précises et à contrôler la qualité de ce que je produis** : deux réflexes que je garde en développement. Aujourd’hui, je me forme au métier de **développeur Web et Web Mobile** à l’ENI École Informatique de Rennes (titre professionnel, Bac+2).
+- 🎓 **Aujourd’hui :** en formation **développeur Web et Web Mobile** à l’ENI École Informatique de Rennes depuis octobre 2026 (titre professionnel, Bac+2)
+- 💻 **Mes stages :** développement web et web design chez Ty Stand, développement web à la CAF du Finistère, test logiciel à la CPAM de Quimper
+- 🏭 **Mon parcours industriel :** Bac pro en électronique numérique, titre pro de conducteur d’installation et de machines automatisées, conduite de machine chez Bolloré et missions en production agroalimentaire
+- 🎮 **En dehors du code :** les jeux vidéo et la façon dont ils sont conçus, la culture japonaise et les mangas
 
 Ce qui me plaît dans le Web, c’est d’avoir les deux côtés : la partie visuelle, qu’on voit tout de suite, et la logique qui la fait fonctionner. Mon objectif : devenir développeur Full Stack, capable de construire une application de l’interface jusqu’au serveur.
 
@@ -45,7 +48,7 @@ Mon premier projet Web, réalisé seul en novembre 2026 pendant ma formation : u
 - Les cartes sont mélangées à chaque partie, puis retournées au clic
 - Deux cartes identiques restent visibles, les autres se recachent
 - Un compteur de coups, un message de victoire, et la barre Espace pour rejouer
-- 5 pages intégrées avec Bootstrap 5, versionnées avec Git et publiées sur GitHub Pages
+- Un site de 5 pages mis en forme avec Bootstrap 5, suivi avec Git et mis en ligne sur GitHub Pages
 
 `HTML` · `CSS` · `JavaScript` · `Bootstrap` · **État :** terminé
 
