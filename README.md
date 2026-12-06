@@ -16,9 +16,9 @@ Je suis au début de mon parcours et je construis mes bases pas à pas. Le déve
 
 Mon objectif est de devenir un développeur Full Stack capable de concevoir des applications utiles, de l’interface jusqu’à leur fonctionnement côté serveur.
 
-## Technologies
+## Langage 
 
-Les technologies que j’étudie et que j’utilise actuellement :
+Les langages que j’étudie et que j’utilise actuellement :
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
@@ -27,7 +27,7 @@ Les technologies que j’étudie et que j’utilise actuellement :
   <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
-Je préfère ne pas afficher de niveaux ou de pourcentages : mes compétences évoluent avec la pratique.
+
 
 ## En cours d’apprentissage
 
